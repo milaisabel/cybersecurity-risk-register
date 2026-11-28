@@ -1,0 +1,14 @@
+
+Asset ID,Asset Name,Asset Type,Asset Owner,Confidentiality,Integrity,Availability,Criticality
+AST-001,Customer Database,Information Asset,Head of Data Management,High,High,High,Critical
+AST-002,Payment Processing Platform,Application,Chief Technology Officer,High,High,High,Critical
+AST-003,Cloud Infrastructure,Infrastructure,Cloud Infrastructure Manager,High,High,High,Critical
+AST-004,Mobile Application,Application,Software Development Manager,High,High,High,Critical
+AST-005,Employee Workstations,Hardware,IT Operations Manager,High,Medium,Medium,High
+AST-006,Corporate Email System,Application,IT Operations Manager,High,Medium,High,High
+AST-007,Identity and Access Management System,Security System,IT Security Manager,High,High,High,Critical
+AST-008,Backup and Recovery Systems,Infrastructure,IT Operations Manager,High,High,High,Critical
+AST-009,Third-Party Payment APIs,External Service,Vendor Management Lead,High,High,High,Critical
+AST-010,Source Code Repository,Information Asset,Software Development Manager,High,High,Medium,High
+AST-011,Employee Records,Information Asset,Human Resources Manager,High,High,Medium,High
+AST-012,Security Monitoring Systems,Security System,IT Security Manager,High,High,High,Critical
